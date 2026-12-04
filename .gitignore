@@ -1,0 +1,34 @@
+# Build outputs
+output/
+build/
+*.o
+*.d
+*.elf
+*.axf
+*.bin
+*.hex
+*.map
+*.lst
+*.lnp
+*.dep
+*.htm
+*.log
+*.sct
+
+# Keil user & local cache
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+DebugConfig/
+Listings/
+Objects/
+RTE/_*/
+
+# Python & IDE
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
